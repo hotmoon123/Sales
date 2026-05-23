@@ -1,0 +1,6 @@
+{
+  "name": "Sales Coaching Intelligence Platform",
+  "description": "Upload a sales call audio file to view a diarized transcript, dynamic sentiment map, and AI-generated salesperson coaching insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
